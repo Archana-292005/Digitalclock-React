@@ -1,0 +1,33 @@
+.head {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  margin: 50px;
+  color: rgb(0, 0, 0);
+}
+
+.time {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+} 
+
+.time {
+  position: relative;
+  z-index: 1;
+  font-size: 2rem;
+  color: #000000;
+  text-shadow: 0 1px 3px rgba(208, 160, 160, 0.6);
+}
+.full-div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+body{
+  background-image: url('./assets/tt.jpeg');
+  background-size:cover;
+  background-repeat: no-repeat;
+  background-position:center;
+}
